@@ -90,6 +90,7 @@ npm test
 
 ## 🌐 Ekosistem Repositori Agentik Lainnya
 
+- 🤖 **[agentik-code](https://github.com/agentikmyid/agentik-code)** — Autonomous AI Coding Agent CLI (alternatif ringan Claude Code / OpenCode) berbasis terminal dengan tool calling, diff preview, dan switch 8 model QRIS.
 - ⚡ **[cara-pakai-claude-cursor-tanpa-kartu-kredit](https://github.com/agentikmyid/cara-pakai-claude-cursor-tanpa-kartu-kredit)** — Panduan lengkap per tool & folder `configs/` siap pakai untuk IDE, CLI, dan n8n.
 - 🏛️ **[financial-ai-agent-architectures](https://github.com/agentikmyid/financial-ai-agent-architectures)** — 12 bab cetak biru & skrip Python untuk Multi-Agent Trading System dan Agentic RAG Keuangan.
 - 🏠 **[Profil Resmi @agentikmyid](https://github.com/agentikmyid)** — Ringkasan ekosistem dan tautan resmi.
