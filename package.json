@@ -1,0 +1,42 @@
+{
+  "name": "agentik-cli",
+  "version": "1.0.0",
+  "description": "Official CLI & configurator for Agentik.my.id — Indonesian AI API Gateway (Gemini 4, DeepSeek V4.1, GLM 5.3) via QRIS without a credit card.",
+  "type": "module",
+  "bin": {
+    "agentik": "./bin/agentik.js"
+  },
+  "main": "./src/cli.js",
+  "scripts": {
+    "start": "node ./bin/agentik.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "agentik",
+    "ai-api-gateway",
+    "indonesia",
+    "qris",
+    "gemini-4",
+    "deepseek",
+    "glm-5",
+    "claude-code",
+    "cursor",
+    "codex",
+    "opencode",
+    "openai-compatible",
+    "anthropic-compatible"
+  ],
+  "homepage": "https://agentik.my.id",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentikmyid/agentik-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agentikmyid/agentik-cli/issues"
+  },
+  "author": "Agentik.my.id <contact@agentik.my.id>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
